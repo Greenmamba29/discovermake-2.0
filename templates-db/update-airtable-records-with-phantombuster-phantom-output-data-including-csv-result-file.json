@@ -1,0 +1,13 @@
+{
+  "id": 6305,
+  "name": "Update Airtable records with Phantombuster phantom output data (including CSV result file)",
+  "description": "Automatically update an Airtable record with the output data from Phantombuster and upload the result CSV file. The template is supposed to be used as an extension in combination with this [template](https://www.integromat.com/en/integration/6304-launch-phantombuster-phantoms-from-airtable).\n\nIf you want to use it as a stand-alone scenario, replace the last 2 modules with the Airtable 'Create a Record' module. ",
+  "url": "6305-update-airtable-records-with-phantombuster-phantom-output-data-including-csv-result-file",
+  "usedApps": [
+    "phantombuster",
+    "regexp",
+    "http",
+    "airtable"
+  ],
+  "usage": 457
+}

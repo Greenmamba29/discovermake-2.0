@@ -1,0 +1,11 @@
+{
+  "id": 6343,
+  "name": "Add Stripe refunds to QuickBooks",
+  "description": "Every time a Stripe charge is refunded, Make will automatically create a QuickBooks refund receipt.\n\nThe template assumes that Stripe customers already exist in your QuickBooks account. You can achieve it with this [template](https://www.integromat.com/en/integration/6342-add-stripe-customers-to-quickbooks).",
+  "url": "6343-add-stripe-refunds-to-quickbooks",
+  "usedApps": [
+    "stripe",
+    "quickbooks"
+  ],
+  "usage": 17
+}

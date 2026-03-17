@@ -1,0 +1,11 @@
+{
+  "id": 8819,
+  "name": "Send emails with info from Airtable to your IT team to remove all systems access after employees resign",
+  "description": "This template is part 2 of the following [template](https://www.integromat.com/en/integration/8815-send-a-calendly-booking-link-via-email-from-watched-airtable-records) which also contains the [Airtable Base](https://airtable.com/shrffHMSJ50xi9w5F/tblpbpqy0PAfasurk/viwhz9gjqHg3WnSxh?blocks=hide) used here. If the employee still wants to resign after the exit interview, HR will need to tick the 'Remove all access?' field so that the IT department (or whoever is responsible) can be emailed to remove the employee's access across all systems.",
+  "url": "8819-send-emails-with-info-from-airtable-to-your-it-team-to-remove-all-systems-access-after-employees-resign",
+  "usedApps": [
+    "airtable",
+    "email"
+  ],
+  "usage": 20
+}

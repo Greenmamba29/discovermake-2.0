@@ -1,0 +1,11 @@
+{
+  "id": 6306,
+  "name": "Launch Phantombuster phantoms from Notion",
+  "description": "Use this template to automatically launch a Phantombuster phantom when a new Notion database item (page) is created. The database item will also be updated with the phantom's Container ID so you can find this item and add result data to it using this [scenario](https://www.integromat.com/en/integration/6307-update-notion-database-items-with-phantombuster-phantom-output-data-csv-and-json-results-download-links).",
+  "url": "6306-launch-phantombuster-phantoms-from-notion",
+  "usedApps": [
+    "notion",
+    "phantombuster"
+  ],
+  "usage": 57
+}

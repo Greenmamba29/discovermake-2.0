@@ -1,0 +1,11 @@
+{
+  "id": 3173,
+  "name": "Add Slack client info with e-mail to Google Sheets spreadsheet with client contacts",
+  "description": "When a Slack message is sent in a specified channel, the scenario checks the Google sheet with addresses. If it’s already there, it does nothing. But if it’s not there, the scenario adds the new email to the list. More information [here](https://www.integromat.com/en/blog/2020/01/30/use-case-creating-a-gmail-ticketing-system-with-integromat/).",
+  "url": "3173-add-slack-client-info-with-e-mail-to-google-sheets-spreadsheet-with-client-contacts",
+  "usedApps": [
+    "slack",
+    "google-sheets"
+  ],
+  "usage": 258
+}

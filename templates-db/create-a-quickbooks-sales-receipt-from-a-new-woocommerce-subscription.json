@@ -1,0 +1,12 @@
+{
+  "id": 5078,
+  "name": "Create a QuickBooks sales receipt from a new WooCommerce subscription",
+  "description": "Every time there's a new WooCommerce subscription, Make will automatically create a QuickBooks sales receipt.\n\nThe template assumes you have products/items synchronized between WooCommerce and QuickBooks. You can achieve that with this Make [template](https://www.integromat.com/en/integration/5077-create-a-quickbooks-item-when-a-new-woocommerce-product-is-added).",
+  "url": "5078-create-a-quickbooks-sales-receipt-from-a-new-woocommerce-subscription",
+  "usedApps": [
+    "woocommerce",
+    "builtin",
+    "quickbooks"
+  ],
+  "usage": 11
+}

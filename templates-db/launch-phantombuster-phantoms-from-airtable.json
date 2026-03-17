@@ -1,0 +1,11 @@
+{
+  "id": 6304,
+  "name": "Launch Phantombuster phantoms from Airtable",
+  "description": "Use this template to automatically launch a Phantombuster phantom when an Airtable record is modified. The Airtable record will also be updated with the phantom's Container ID so you can find this record and add result data to it using this [scenario](https://www.integromat.com/en/integration/6305-update-airtable-records-with-phantombuster-phantom-output-data-including-csv-result-file).\n\nYour Airtable table has to include a field of type 'Last modified time'. We recommend setting it up the way that it changes when a specified field (a trigger - you can name it 'Launch phantom' and it can be of type 'Checkbox' for example) is updated.",
+  "url": "6304-launch-phantombuster-phantoms-from-airtable",
+  "usedApps": [
+    "airtable",
+    "phantombuster"
+  ],
+  "usage": 134
+}

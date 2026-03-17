@@ -1,0 +1,11 @@
+{
+  "id": 6610,
+  "name": "Update Airtable records when corresponding ClickUp task's are completed",
+  "description": "Instantly receive status changes of ClickUp tasks and update the status of the corresponding records in Airtable. Ensure that there's a 'complete' status for your ClickUp tasks for this automation to work correctly.\n\nThis template is the second part of the following [template](https://www.integromat.com/en/integration/6609-create-clickup-tasks-from-airtable-records) and uses the same Airtable Base.\n",
+  "url": "6610-update-airtable-records-when-corresponding-clickup-task-s-are-completed",
+  "usedApps": [
+    "clickup",
+    "airtable"
+  ],
+  "usage": 96
+}

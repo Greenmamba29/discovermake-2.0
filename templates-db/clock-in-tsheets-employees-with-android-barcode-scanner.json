@@ -1,0 +1,11 @@
+{
+  "id": 3746,
+  "name": "Clock-in TSheets employees with Android Barcode scanner",
+  "description": "Every time a barcode / QR code is scanned via the Make Android app, Make will automatically clock-in the timesheet of a TSheets user. \nPrerequisite: This template requires to have barcodes already generated for all users as explained in [this template](https://www.integromat.com/en/integration/3738-create-barcodes-for-tsheets-users).",
+  "url": "3746-clock-in-tsheets-employees-with-android-barcode-scanner",
+  "usedApps": [
+    "android",
+    "tsheets"
+  ],
+  "usage": 7
+}

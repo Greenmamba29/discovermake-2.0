@@ -1,0 +1,11 @@
+{
+  "id": 6582,
+  "name": "Find and delete Google Calendar events when new Todoist tasks are completed",
+  "description": "Find and delete Google Calendar events when new Todoist tasks are completed.\n\nContents of previously created Todoist tasks must be Google Calendar Event IDs in order to use this template. You can use [this template](https://www.integromat.com/en/integration/6569-add-new-google-calendar-events-to-todoist-as-tasks) in order to meet the flow requirements.",
+  "url": "6582-find-and-delete-google-calendar-events-when-new-todoist-tasks-are-completed",
+  "usedApps": [
+    "todoist",
+    "google-calendar"
+  ],
+  "usage": 160
+}

@@ -1,0 +1,14 @@
+{
+  "id": 8779,
+  "name": "Automatically start the onboarding process once a field is ticked in Airtable",
+  "description": "This template is the third part of this [template](https://www.integromat.com/en/integration/8780-invite-a-suitable-candidate-to-an-interview-or-send-them-a-rejection-email-automatically) and uses the same [Airtable Base](https://airtable.com/shreyrZhKjcNhvBAu/tblnSFapeaV6Jq9vg/viwEnqdCbaeEob0ZS?blocks=hide). This automation watches the 'Signed contract received' field. If ticked, the onboarding process starts by creating an employee in BambooHR, creating an IT service ticket in Freshdesk to request resources and login credentials and emails a Calendly link for the employee to book a timeslot for an induction/training.",
+  "url": "8779-automatically-start-the-onboarding-process-once-a-field-is-ticked-in-airtable",
+  "usedApps": [
+    "airtable",
+    "bamboohr",
+    "freshdesk",
+    "calendly",
+    "email"
+  ],
+  "usage": 102
+}

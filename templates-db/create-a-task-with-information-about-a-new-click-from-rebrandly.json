@@ -1,0 +1,12 @@
+{
+  "id": 2956,
+  "name": "Create a task with information about a new click from Rebrandly",
+  "description": "When a new click in Rebrandly is received, Make searches the Rebrandly link in Google Sheets where the recepients of the links are stored. Then a new task containing all information about the recepient is created in Asana. This scenario is dependent on [this scenario](https://www.integromat.com/en/integration/2953-create-a-link-in-rebrandly-for-each-contact-in-google-sheets-and-send-it-via-gmail).",
+  "url": "2956-create-a-task-with-information-about-a-new-click-from-rebrandly",
+  "usedApps": [
+    "rebrandly",
+    "google-sheets",
+    "asana"
+  ],
+  "usage": 13
+}

@@ -1,0 +1,11 @@
+{
+  "id": 3253,
+  "name": "2. Move files that meets specified criteria to another folder and create a task for that file",
+  "description": "When a file is sent to a folder in Egnyte and meets specified criteria, that file is then moved to another folder, and new tasks for that file are created. This scenario assists [this scenario,](https://www.integromat.com/en/integration/3252-1-create-a-task-in-egnyte) which creates a task for the file, and [this scenario,](https://www.integromat.com/en/integration/3254-3-move-files-meeting-specified-criteria-to-another-folder-and-create-file-link-for-that-files) which creates a file link for that file and sends it via Slack.",
+  "url": "3253-2-move-files-that-meets-specified-criteria-to-another-folder-and-create-a-task-for-that-file",
+  "usedApps": [
+    "egnyte",
+    "egnyte"
+  ],
+  "usage": 5
+}

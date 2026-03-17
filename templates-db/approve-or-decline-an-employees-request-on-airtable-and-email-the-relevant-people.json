@@ -1,0 +1,12 @@
+{
+  "id": 8805,
+  "name": "Approve or decline an employee's request on Airtable and email the relevant people",
+  "description": "This automation forms the second part of this [template](https://www.integromat.com/en/integration/8802-capture-your-employee-s-special-requests-on-airtable-and-send-slack-notifications) which uses the same [Airtable Base.](https://airtable.com/shrq94sArZkbeoMXq/tblmnpeH14Lx6cotS/viwm9uS6YN3Qd7ryh?blocks=hide) After reviewing the employee's request (like the gym access example used previously), you can select Approved or Declined under the 'Request status' field. If declined, the employee will be informed, if approved, you need to select the recipient of the email that will attend to the request by providing the access card etc.",
+  "url": "8805-approve-or-decline-an-employee-s-request-on-airtable-and-email-the-relevant-people",
+  "usedApps": [
+    "airtable",
+    "builtin",
+    "email"
+  ],
+  "usage": 30
+}

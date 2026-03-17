@@ -1,0 +1,12 @@
+{
+  "id": 8836,
+  "name": "Upload files translated by RWS Language Cloud to items in Monday",
+  "description": "This template periodically loads Monday items with the status \"Working on it\" and checks the translation for each item in RWS Language Cloud. If the translation is ready, Make retrieves translated files, uploads them to the item and sets the status of the item to \"Done\". \n\nThe template expects your Monday board to have these columns beside the default ones:\n1) RWS project id as text\n2) Languages as dropdown\n3) Source Files as files\n4) Translated Files as files\n\nThe template is scheduled to run every 15 minutes. You can change the schedule after you set up the template.\n\nIf you want to extend this automation, take a look at the following [template](https://www.integromat.com/en/integration/8835-create-projects-in-rws-language-cloud-from-new-items-in-monday), that periodically checks for new items in Monday and uses the retrieved item's files to create new translation projects in RWS Language Cloud.",
+  "url": "8836-upload-files-translated-by-rws-language-cloud-to-items-in-monday",
+  "usedApps": [
+    "monday",
+    "rws-language-cloud",
+    "builtin"
+  ],
+  "usage": 18
+}

@@ -1,0 +1,11 @@
+{
+  "id": 6387,
+  "name": "Add Notion database items (pages) to Monday as items",
+  "description": "Use this template to automatically create a Monday item when a new Notion database item (page) is created.\n\nIf you want to sync the task's status, we recommend creating a Notion property of type *select* and adding the Monday statuses to it as options.\n\nFor a 2-way items synchronization, use it in combination with this [template](https://www.integromat.com/en/integration/6386-add-items-from-a-monday-board-to-a-notion-database). We recommend marking items imported from Notion, for example by creating a Notion ID *text* column where you'll store IDs of Notion items. These items will be left out by the Make automation that imports Monday items to Notion.",
+  "url": "6387-add-notion-database-items-pages-to-monday-as-items",
+  "usedApps": [
+    "notion",
+    "monday"
+  ],
+  "usage": 232
+}

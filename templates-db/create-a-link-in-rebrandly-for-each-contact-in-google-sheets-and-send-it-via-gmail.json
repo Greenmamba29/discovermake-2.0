@@ -1,0 +1,12 @@
+{
+  "id": 2953,
+  "name": "Create a link in Rebrandly for each contact in Google Sheets and send it via Gmail",
+  "description": "List all contacts in Google Sheets meeting specified criteria and create a link for each contact using Rebrandly. Contain the Rebrandly link in the e-mail for the recipient. Add the record with the e-mail address together with the Rebrandly link in Google Sheets, so [this scenario](https://www.integromat.com/en/integration/2956-create-a-task-with-information-about-a-new-click-from-rebrandly) can find which person clicked on the link.",
+  "url": "2953-create-a-link-in-rebrandly-for-each-contact-in-google-sheets-and-send-it-via-gmail",
+  "usedApps": [
+    "google-sheets",
+    "rebrandly",
+    "google-email"
+  ],
+  "usage": 14
+}

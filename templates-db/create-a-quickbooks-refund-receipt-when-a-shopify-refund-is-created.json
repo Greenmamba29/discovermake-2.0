@@ -1,0 +1,12 @@
+{
+  "id": 5014,
+  "name": "Create a QuickBooks refund receipt when a Shopify refund is created",
+  "description": "Every time a new Shopify refund is created, Make will automatically create a QuickBooks refund receipt.\n\nThe template assumes you have products/items and customers synchronized between Shopify and QuickBooks. You can achieve that with following Make templates: [product/items](https://www.integromat.com/en/integration/5013-create-a-quickbooks-item-when-a-new-shopify-product-is-added), [customers](https://www.integromat.com/en/integration/5020-create-a-quickbooks-customer-from-a-new-shopify-customer), [new QuickBooks customers from Shopify orders](https://www.integromat.com/en/integration/5011-create-a-quickbooks-customer-when-a-shopify-order-is-placed).",
+  "url": "5014-create-a-quickbooks-refund-receipt-when-a-shopify-refund-is-created",
+  "usedApps": [
+    "shopify",
+    "builtin",
+    "quickbooks"
+  ],
+  "usage": 11
+}

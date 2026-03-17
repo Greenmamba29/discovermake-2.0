@@ -1,0 +1,12 @@
+{
+  "id": 2920,
+  "name": "Update the position of card in Trello after completing of its twin in Focuster",
+  "description": "When an action in Focuster is completed and matches specified criteria, the linked card is moved into a specified board and list.\nThe template is dependent on [this template](https://www.integromat.com/en/integration/2918-send-a-new-card-with-attachments-from-trello-into-focuster).\nWhen updating the note in Focuster, please make sure that the string with IDs is in the end of the note.",
+  "url": "2920-update-the-position-of-card-in-trello-after-completing-of-its-twin-in-focuster",
+  "usedApps": [
+    "focuster",
+    "regexp",
+    "trello"
+  ],
+  "usage": 11
+}

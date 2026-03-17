@@ -1,0 +1,12 @@
+{
+  "id": 3670,
+  "name": "Create an Event Ticketing system with Google Sheets, Google Docs & Barcodes - Part 2 (Android)",
+  "description": "Every time a Barcode/QR code is scanned via the Make Android app, a scenario will be triggered to verify if the ticket has already been scanned or not. Depending on the outcome, a push notification is sent back to your Android device and the ticket is marked as \"scanned\" in Google Sheets. The template uses this [example spreadsheet](https://docs.google.com/spreadsheets/d/1TT20-T21gBQkIfJ3zG7fDB6lgT-KRd3OLus4rgzxhA0/edit?usp=sharing\n) and is the second part of [this template](https://www.integromat.com/en/integration/3669-create-a-ticketing-system-with-google-sheets-google-docs-barcodes-android-part-1).",
+  "url": "3670-create-an-event-ticketing-system-with-google-sheets-google-docs-barcodes-part-2-android",
+  "usedApps": [
+    "android",
+    "google-sheets",
+    "builtin"
+  ],
+  "usage": 101
+}

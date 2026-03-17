@@ -1,0 +1,12 @@
+{
+  "id": 6329,
+  "name": "Add Revolut Business draft payments to Notion",
+  "description": "Every time a new Revolut Business draft payment is created, Make will automatically add it to Notion as a new database item.\n\nYou can use it in combination with this [template](https://www.integromat.com/en/integration/6330-update-a-notion-database-when-revolut-business-draft-payments-are-processed). It updates the database item once the payment is processed.",
+  "url": "6329-add-revolut-business-draft-payments-to-notion",
+  "usedApps": [
+    "revolut",
+    "builtin",
+    "notion"
+  ],
+  "usage": 27
+}

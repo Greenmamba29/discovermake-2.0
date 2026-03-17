@@ -1,0 +1,12 @@
+{
+  "id": 8845,
+  "name": "Update the ticket metric in Databox with the number of Zendesk tickets created on the previous day",
+  "description": "Use this template to automatically update a ticket metric in Databox with the number of Zendesk tickets created on the previous day. \n\nThis scenario is scheduled to run every day at 10:00. You can change it by clicking on the clock icon on the first module (you can change the time, but please don't change the frequency if you want the scenario to work properly).\n\nIf you want to update the metric with all your existing tickets at once, please use [this template](https://www.integromat.com/en/integration/8844-create-a-ticket-metric-in-databox-with-the-number-of-zendesk-tickets-created-each-day). Then you can use this template to update the metric regularly.",
+  "url": "8845-update-the-ticket-metric-in-databox-with-the-number-of-zendesk-tickets-created-on-the-previous-day",
+  "usedApps": [
+    "zendesk",
+    "util",
+    "databox"
+  ],
+  "usage": 8
+}

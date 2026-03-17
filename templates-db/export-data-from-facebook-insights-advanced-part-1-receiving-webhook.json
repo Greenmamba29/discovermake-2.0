@@ -1,0 +1,15 @@
+{
+  "id": 4266,
+  "name": "Export data from Facebook Insights (advanced) - PART 1 - receiving webhook",
+  "description": "This scenario listens to the [other](https://www.integromat.com/en/integration/4265-create-a-job-in-facebook-insights-advanced-part-2) scenario where the request for Facebook Insights report is requested. When a new webhook is received, Make checks the status of the report being created. If the report is ready, the data are sent to Google Sheets spreadsheet. Otherwise a new request for check of the status is sent with a delay. This scenario is intended for advanced reports which take more time to process and the \"Get Insights\" module is not sufficient.",
+  "url": "4266-export-data-from-facebook-insights-advanced-part-1-receiving-webhook",
+  "usedApps": [
+    "gateway",
+    "facebook-insights",
+    "builtin",
+    "google-sheets",
+    "util",
+    "http"
+  ],
+  "usage": 153
+}

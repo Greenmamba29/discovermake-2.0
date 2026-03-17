@@ -1,0 +1,12 @@
+{
+  "id": 4941,
+  "name": "Update a Google Sheets spreadsheet when a PandaDoc document is completed",
+  "description": "If there is a new completed PandaDoc document, Make will automatically update a Google Sheets spreadsheet.\n\nYou can schedule the scenario to run as you need but adjust the first filter (\"only the most recent\") accordingly. For example, if it runs every 60 minutes, only documents modified in that time span should pass the filter. The template uses [this spreadsheet](https://docs.google.com/spreadsheets/d/1I8qedM7bzeer2w-eDaJrCeaoMMY42XJZuM0Iyo8EVrc/edit?usp=sharing) and can be used as an extension to this Make [template](https://www.integromat.com/en/integration/4939-create-and-send-pandadoc-documents-from-a-google-sheets-spreadsheet-and-update-the-spreadsheet).",
+  "url": "4941-update-a-google-sheets-spreadsheet-when-a-pandadoc-document-is-completed",
+  "usedApps": [
+    "pandadoc",
+    "builtin",
+    "google-sheets"
+  ],
+  "usage": 40
+}

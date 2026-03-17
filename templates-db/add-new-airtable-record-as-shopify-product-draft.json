@@ -1,0 +1,13 @@
+{
+  "id": 3592,
+  "name": "Add new Airtable record as Shopify product draft",
+  "description": "Every time you add a new record to Airtable, a new Shopify product will be drafted with all of the record data. Assigned Shopify product ID will be saved back in Airtable. [Here](https://airtable.com/shrLaV3QPd3Y5chEG) is the table used in this scenario.\nYou can also use [this](https://www.integromat.com/template/3593) template to keep track of your orders.",
+  "url": "3592-add-new-airtable-record-as-shopify-product-draft",
+  "usedApps": [
+    "airtable",
+    "builtin",
+    "http",
+    "shopify"
+  ],
+  "usage": 313
+}

@@ -1,0 +1,12 @@
+{
+  "id": 5360,
+  "name": "Create a Teamwork task from a new Google Tasks task",
+  "description": "Using this template, Make regularly checks for new tasks in Google Tasks and automatically creates a new Teamwork task.\n\nBy default, a Teamwork task is created from a new and an updated Google Tasks task. A Data store is used to store the IDs of all Google Tasks that have their respective task created in Teamwork. Once those Google Tasks get updated, Make won't create a new Teamwork task.\n\nIf you wish to create Teamwork tasks from new and updated Google Tasks, use [this template](https://www.integromat.com/en/integration/5358-create-a-teamwork-task-from-a-new-or-updated-google-tasks-task). If you want to create and update Teamwork tasks, use [following template](https://www.integromat.com/en/integration/5359-create-or-update-a-teamwork-task-from-a-new-or-updated-google-tasks-task).",
+  "url": "5360-create-a-teamwork-task-from-a-new-google-tasks-task",
+  "usedApps": [
+    "google-tasks",
+    "datastore",
+    "teamwork"
+  ],
+  "usage": 6
+}

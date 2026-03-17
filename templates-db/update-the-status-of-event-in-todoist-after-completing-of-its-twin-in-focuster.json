@@ -1,0 +1,12 @@
+{
+  "id": 2912,
+  "name": "Update the status of event in Todoist after completing of its twin in Focuster",
+  "description": "When an action in Focuster is completed and matches specified criteria, the status of linked task in Todoist is also updated to \"completed\".\nThe template is dependent on [this template](https://www.integromat.com/en/integration/2914-send-a-new-event-in-todoist-into-focuster).\nWhen updating the note in Focuster, the string with ID should be always in the end of the note.",
+  "url": "2912-update-the-status-of-event-in-todoist-after-completing-of-its-twin-in-focuster",
+  "usedApps": [
+    "focuster",
+    "regexp",
+    "todoist"
+  ],
+  "usage": 22
+}

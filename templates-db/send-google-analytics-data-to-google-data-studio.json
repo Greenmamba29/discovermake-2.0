@@ -1,0 +1,11 @@
+{
+  "id": 8897,
+  "name": "Send Google Analytics data to Google Data Studio",
+  "description": "Create reports in Google Data Studio with Google Analytics data automatically using this template. It's important to follow the steps [here](https://www.integromat.com/en/help/app/google-data-studio) to connect your Google Data Studio account with Make.",
+  "url": "8897-send-google-analytics-data-to-google-data-studio",
+  "usedApps": [
+    "google-data-studio",
+    "google-analytics"
+  ],
+  "usage": 277
+}

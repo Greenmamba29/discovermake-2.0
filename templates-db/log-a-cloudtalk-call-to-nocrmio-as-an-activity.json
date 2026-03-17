@@ -1,0 +1,11 @@
+{
+  "id": 6185,
+  "name": "Log a CloudTalk call to noCRM.io as an activity",
+  "description": "Use this template to automatically create a noCRM.io lead activity when a new CloudTalk call is registered.\n\nThe template assumes the CloudTalk contact already exists in noCRM.io. You can add CloudTalk contact to noCRM.io as a lead using this [template](https://www.integromat.com/en/integration/6188-create-a-nocrm-io-lead-from-a-cloudtalk-contact).",
+  "url": "6185-log-a-cloudtalk-call-to-nocrm-io-as-an-activity",
+  "usedApps": [
+    "cloudtalk",
+    "nocrm-io"
+  ],
+  "usage": 7
+}

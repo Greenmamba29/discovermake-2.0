@@ -1,0 +1,11 @@
+{
+  "id": 6198,
+  "name": "Delete Deputy schedules from Google Sheets",
+  "description": "This scenario deletes corresponding rows from a Google Sheets spreadsheet (sample is [here](https://docs.google.com/spreadsheets/d/1RilbV429rA3xxO94drQCOMII0F7lTlX5NW1P_8uktkw/edit#gid=0)) whenever a schedule is deleted in Deputy.\n\nPlease visit also [this template](https://www.integromat.com/en/integration/6197-export-deputy-schedule-information-to-google-sheets) which creates or updates Deputy schedules in Google Sheets. You will likely need to use both templates if you want to fully sync Deputy schedules with Google Sheets.\n",
+  "url": "6198-delete-deputy-schedules-from-google-sheets",
+  "usedApps": [
+    "deputy",
+    "google-sheets"
+  ],
+  "usage": 5
+}

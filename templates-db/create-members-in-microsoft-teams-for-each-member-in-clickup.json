@@ -1,0 +1,13 @@
+{
+  "id": 3154,
+  "name": "Create members in Microsoft Teams for each member in ClickUp",
+  "description": "Retrieve a team in ClickUp. Create a member in Microsoft Teams for each member in ClickUp team. The data store is used for storing the IDs and given names of the members so [this scenario](https://www.integromat.com/en/integration/3153-create-a-team-in-microsoft-teams-for-each-space-in-clickup-and-add-coresponding-members) for creating new teams from spaces can add corresponding members to the newly created team.",
+  "url": "3154-create-members-in-microsoft-teams-for-each-member-in-clickup",
+  "usedApps": [
+    "clickup",
+    "builtin",
+    "microsoft-teams",
+    "datastore"
+  ],
+  "usage": 17
+}

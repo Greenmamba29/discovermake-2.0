@@ -1,0 +1,14 @@
+{
+  "id": 9125,
+  "name": "Pause or activate all campaigns in a Google Ads account from an incoming webhook",
+  "description": "Please disable your ad blockers when working with our Google Ads apps. The ad blockers may cause unexpected behavior.\n\nEvery time a new webhook ping is received with specific URL parameters, all campaigns in a Google Ads account will be instantly paused or activated.\n\nA sample webhook URL with required parameters is: https://hook.integromat.com/abcdefgh?action=activate&customerId=1234567890\n\nThe `action` parameter can be either `pause` or `activate`. \nThe `customerId` parameter is the ID of the Google Ads account where you want to change the campaign statuses.",
+  "url": "9125-pause-or-activate-all-campaigns-in-a-google-ads-account-from-an-incoming-webhook",
+  "usedApps": [
+    "gateway",
+    "util",
+    "google-ads-campaign-management",
+    "builtin",
+    "email"
+  ],
+  "usage": 84
+}

@@ -1,0 +1,11 @@
+{
+  "id": 2970,
+  "name": "Update a person in Pipedrive with records from a submitted form in Typeform",
+  "description": "When a new response in Typeform is received, the person in Pipedrive is updated with the records from Typeform. This scenario was created to cooperate with [this](https://www.integromat.com/en/integration/2971-create-a-task-in-pipedrive-crm-after-a-new-click-is-received-in-rebrandly) and [this](https://www.integromat.com/en/integration/2969-create-a-rebrandly-url-with-a-link-of-a-prefilled-typeform-for-a-new-person-in-pipedrive) scenario.",
+  "url": "2970-update-a-person-in-pipedrive-with-records-from-a-submitted-form-in-typeform",
+  "usedApps": [
+    "typeform",
+    "pipedrive"
+  ],
+  "usage": 82
+}

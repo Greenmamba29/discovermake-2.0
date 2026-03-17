@@ -1,0 +1,12 @@
+{
+  "id": 2967,
+  "name": "Create a task in HubSpot CRM after a new click is received in Rebrandly",
+  "description": "When a new click is received in Rebrandly and meets specified criteria, a new engagement in HubSpot CRM is created and associated with a specified record. This scenario was created to cooperate with [this](https://www.integromat.com/en/integration/2965-make-a-prefilled-airtable-link-for-a-new-record-in-hubspot-crm-and-shorten-it-by-rebrandly) and [this](https://www.integromat.com/en/integration/2966-update-a-record-in-hubspot-crm-by-records-from-airtable-form) scenario.",
+  "url": "2967-create-a-task-in-hubspot-crm-after-a-new-click-is-received-in-rebrandly",
+  "usedApps": [
+    "rebrandly",
+    "regexp",
+    "hubspotcrm"
+  ],
+  "usage": 19
+}

@@ -1,0 +1,11 @@
+{
+  "id": 3554,
+  "name": "Add new Eventbrite attendees to Airtable",
+  "description": "New Eventbrite attendees will be added to Airtable with relevant details. [Here](https://airtable.com/shrSLu0YsySlVRsoa) is the table used in this scenario.\nYou can also use a similar scenario for [events](https://www.integromat.com/en/integration/3555-add-new-eventbrite-events-to-airtable).",
+  "url": "3554-add-new-eventbrite-attendees-to-airtable",
+  "usedApps": [
+    "eventbrite",
+    "airtable"
+  ],
+  "usage": 84
+}

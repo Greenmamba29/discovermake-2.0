@@ -1,0 +1,12 @@
+{
+  "id": 6330,
+  "name": "Update a Notion database when Revolut Business draft payments are processed",
+  "description": "Every time a Revolut Business draft payment is processed, Make will automatically update a Notion database.\n\nThe template works with the Notion property (the one that gets updated) named 'Processed', of type Checkbox.\n\nThe template is supposed to be used as an extension in combination with this [template](https://www.integromat.com/en/integration/6329-add-revolut-business-draft-payments-to-notion).",
+  "url": "6330-update-a-notion-database-when-revolut-business-draft-payments-are-processed",
+  "usedApps": [
+    "revolut",
+    "builtin",
+    "notion"
+  ],
+  "usage": 72
+}

@@ -1,0 +1,12 @@
+{
+  "id": 5015,
+  "name": "Create a QuickBooks sales receipt from a new Shopify order",
+  "description": "Every time a Shopify order is paid, Make will automatically create a QuickBooks sales receipt.\n\nThe template assumes you have products/items synchronized between Shopify and QuickBooks. You can achieve that with this Make [template](https://www.integromat.com/en/integration/5013-create-a-quickbooks-item-when-a-new-shopify-product-is-added).",
+  "url": "5015-create-a-quickbooks-sales-receipt-from-a-new-shopify-order",
+  "usedApps": [
+    "shopify",
+    "builtin",
+    "quickbooks"
+  ],
+  "usage": 71
+}

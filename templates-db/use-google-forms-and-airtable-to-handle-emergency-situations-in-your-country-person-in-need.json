@@ -1,0 +1,13 @@
+{
+  "id": 3372,
+  "name": "Use Google Forms and Airtable to handle emergency situations in your country - Person in need",
+  "description": "When a new person in need submits a form via Airtable, Make checks whether there is a free volunteer able to help. If so, the new volunteer is assigned to that patient. If not, a thank-you message is sent to the volunteer. You may copy [this](https://airtable.com/shrwAFIhTerDSQ5rf/tblAZx4mIvile2lt8/viwb0So4ZgpENmCOi?blocks=hide) base to use in this scenario. This scenario works together with this [scenario](https://www.integromat.com/en/integration/3293-use-airtable-to-handle-emergency-situations-in-your-country-volunteer). To have this scenario functional, the PRO account in Airtable is needed.",
+  "url": "3372-use-google-forms-and-airtable-to-handle-emergency-situations-in-your-country-person-in-need",
+  "usedApps": [
+    "airtable",
+    "builtin",
+    "android",
+    "google-email"
+  ],
+  "usage": 8
+}

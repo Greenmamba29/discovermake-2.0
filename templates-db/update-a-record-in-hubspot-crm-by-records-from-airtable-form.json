@@ -1,0 +1,11 @@
+{
+  "id": 2966,
+  "name": "Update a record in HubSpot CRM by records from Airtable form",
+  "description": "Watch Airtable whether there is a new specified form submitted, if so its records are sent to HubSpot to update an existing record. This scenario was created to cooperate with [this](https://www.integromat.com/en/integration/2965-make-a-prefilled-airtable-link-for-a-new-record-in-hubspot-crm-and-shorten-it-by-rebrandly) and [this](https://www.integromat.com/en/integration/2967-create-a-task-in-hubspot-crm-after-a-new-click-is-received-in-rebrandly) scenario.",
+  "url": "2966-update-a-record-in-hubspot-crm-by-records-from-airtable-form",
+  "usedApps": [
+    "airtable",
+    "hubspotcrm"
+  ],
+  "usage": 270
+}

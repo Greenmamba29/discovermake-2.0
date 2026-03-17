@@ -1,0 +1,11 @@
+{
+  "id": 3074,
+  "name": "Advanced - Create a Job in CloudConvert (Archive + Export - per 1 File)",
+  "description": "Use module Create a Job to convert a large number of files and put them to one archive. The scenario [on this link](https://www.integromat.com/en/integration/3062-create-a-new-job-for-export-url-tasks-download-files-from-export-url-tasks-in-cloudconvert) may assist with exporting/downloading the files and uploading them back to Google Drive after the job is finished.",
+  "url": "3074-advanced-create-a-job-in-cloudconvert-archive-export-per-1-file",
+  "usedApps": [
+    "google-drive",
+    "cloudconvert"
+  ],
+  "usage": 14
+}

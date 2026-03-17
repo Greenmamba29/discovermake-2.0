@@ -1,0 +1,12 @@
+{
+  "id": 6652,
+  "name": "Send a Gmail message from a LinkedIn Lead Gen Forms submission (shorter version)",
+  "description": "Every time a new LinkedIn Lead Gen Forms submission is collected, a Gmail message containing lead details will be sent.\n\nThis template expects your LinkedIn form to contain at least these fields:\n1) First name\n2) Last name\n3) Company name\n4) Email address\n5) Phone number\n\nIf your are using multiple forms asking different sets of questions, you should rather use [this template.](https://www.integromat.com/en/integration/6263-send-a-gmail-message-from-a-linkedin-lead-generation-ads-form-submission)",
+  "url": "6652-send-a-gmail-message-from-a-linkedin-lead-gen-forms-submission-shorter-version",
+  "usedApps": [
+    "linkedin-lead-gen-forms",
+    "util",
+    "google-email"
+  ],
+  "usage": 137
+}

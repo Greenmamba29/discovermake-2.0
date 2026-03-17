@@ -1,0 +1,11 @@
+{
+  "id": 6178,
+  "name": "Create a Copper activity from a new CloudTalk call",
+  "description": "Use this template to automatically create a Copper person activity when a new CloudTalk call is registered.\n\nThe template assumes the CloudTalk contact already exists in Copper. You can add CloudTalk contact to Copper as a person using this [template](https://www.integromat.com/en/integration/5376-create-a-copper-person-from-a-new-cloudtalk-contact).",
+  "url": "6178-create-a-copper-activity-from-a-new-cloudtalk-call",
+  "usedApps": [
+    "cloudtalk",
+    "prosperworks"
+  ],
+  "usage": 0
+}

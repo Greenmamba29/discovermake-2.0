@@ -1,0 +1,14 @@
+{
+  "id": 8837,
+  "name": "Create projects in RWS Language Cloud from new Trello cards",
+  "description": "This template periodically checks for new Trello cards and uses the retrieved card attachments to create new translation projects in RWS Language Cloud.\n\nThe scenario loads cards from the list \"To Do\", uploads card attachments to RWS Language Cloud for translation and moves the card to the list 'In Translation\".\n\nThe template is scheduled to run every 15 minutes. You can change the schedule after you set up the template.\n\nIf you want to extend this automation, take a look at the following [template](https://www.integromat.com/en/integration/8838-upload-files-translated-by-rws-language-cloud-to-trello-card), that periodically checks translations and attaches translated files to Trello cards.",
+  "url": "8837-create-projects-in-rws-language-cloud-from-new-trello-cards",
+  "usedApps": [
+    "trello",
+    "builtin",
+    "http",
+    "rws-language-cloud",
+    "util"
+  ],
+  "usage": 15
+}

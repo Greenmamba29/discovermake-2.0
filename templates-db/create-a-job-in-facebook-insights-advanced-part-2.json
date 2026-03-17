@@ -1,0 +1,11 @@
+{
+  "id": 4265,
+  "name": "Create a Job in Facebook Insights (advanced) - PART 2",
+  "description": "This scenario creates a request for Facebook Insights report. Once the request is submitted, a webhook is sent so the [other](https://www.integromat.com/en/integration/4266-export-data-from-facebook-insights-advanced-part-1-receiving-webhook) scenario can then check on its status and once it is ready, download the report.",
+  "url": "4265-create-a-job-in-facebook-insights-advanced-part-2",
+  "usedApps": [
+    "facebook-insights",
+    "http"
+  ],
+  "usage": 53
+}

@@ -1,0 +1,11 @@
+{
+  "id": 2969,
+  "name": "Create a Rebrandly URL with a link of a prefilled Typeform for a new person in Pipedrive",
+  "description": "When a new person in Pipedrive CRM is made, a new link for prefilled form in Typeform is made and then shortened by Rebrandly. The newly created link is then sent to Pipedrive where the person is updated. This scenario becomes effective when using together with [this](https://www.integromat.com/en/integration/2970-update-a-person-in-pipedrive-with-records-from-a-submitted-form-in-typeform) and [this](https://www.integromat.com/en/integration/2971-create-a-task-in-pipedrive-crm-after-a-new-click-is-received-in-rebrandly) scenario.",
+  "url": "2969-create-a-rebrandly-url-with-a-link-of-a-prefilled-typeform-for-a-new-person-in-pipedrive",
+  "usedApps": [
+    "pipedrive",
+    "rebrandly"
+  ],
+  "usage": 0
+}

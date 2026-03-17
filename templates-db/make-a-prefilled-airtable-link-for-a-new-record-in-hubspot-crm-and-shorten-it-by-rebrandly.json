@@ -1,0 +1,11 @@
+{
+  "id": 2965,
+  "name": "Make a prefilled Airtable link for a new record in HubSpot CRM and shorten it by Rebrandly",
+  "description": "When a new record in HubSpot CRM is created, a new prefilled link to Airtable form is created and then shortened by Rebrandly. Then, the record in HubSpot CRM is updated with the new URL from Rebrandly. This scenario was created to cooperate with [this](https://www.integromat.com/en/integration/2966-update-a-record-in-hubspot-crm-by-records-from-airtable-form) and [this](https://www.integromat.com/en/integration/2967-create-a-task-in-hubspot-crm-after-a-new-click-is-received-in-rebrandly) scenario.",
+  "url": "2965-make-a-prefilled-airtable-link-for-a-new-record-in-hubspot-crm-and-shorten-it-by-rebrandly",
+  "usedApps": [
+    "hubspotcrm",
+    "rebrandly"
+  ],
+  "usage": 2
+}

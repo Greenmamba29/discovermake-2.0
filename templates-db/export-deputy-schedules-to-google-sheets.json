@@ -1,0 +1,12 @@
+{
+  "id": 6197,
+  "name": "Export Deputy schedules to Google Sheets",
+  "description": "This template exports or updates Deputy schedules to a Google Sheets spreadsheet as soon as changes are made in Deputy.\n\nNew schedules are added as new rows. Changes to existing schedules in Deputy will update the corresponding row in the target Google Sheets spreadsheet (sample spreadsheet [here](https://docs.google.com/spreadsheets/d/1RilbV429rA3xxO94drQCOMII0F7lTlX5NW1P_8uktkw/edit?usp=sharing)). \n\nDeletions of schedules in Deputy will NOT be synced with the spreadsheet by this template. In order to also sync the deletions, please also implement [this template](https://www.integromat.com/en/integration/6198-delete-deputy-schedules-from-google-sheets).",
+  "url": "6197-export-deputy-schedules-to-google-sheets",
+  "usedApps": [
+    "deputy",
+    "google-sheets",
+    "builtin"
+  ],
+  "usage": 26
+}

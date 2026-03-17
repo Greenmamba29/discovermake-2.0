@@ -1,0 +1,12 @@
+{
+  "id": 6307,
+  "name": "Update Notion database items with Phantombuster phantom output data (CSV and JSON results download links)",
+  "description": "Automatically update a Notion database item (page) with the output data (download links with CSV and JSON results) from Phantombuster. The template is supposed to be used as an extension in combination with this [template](https://www.integromat.com/en/integration/6306-launch-phantombuster-phantoms-from-notion).\n\nIf you want to use it as a stand-alone scenario, replace the last 2 modules with the Notion 'Create a Database Item' module. ",
+  "url": "6307-update-notion-database-items-with-phantombuster-phantom-output-data-csv-and-json-results-download-links",
+  "usedApps": [
+    "phantombuster",
+    "regexp",
+    "notion"
+  ],
+  "usage": 173
+}

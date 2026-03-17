@@ -1,0 +1,12 @@
+{
+  "id": 5258,
+  "name": "Create a Ticketing system with Google Sheets, Google Docs, Barcodes & Android - Part 2",
+  "description": "This template helps you set up a ticketing system. Make will automatically search for the barcode scanned with your Android device. Then, your spreadsheet is updated and a push notification is sent back to your device. The template is the second part of [this tutorial](https://www.integromat.com/en/integration/3669-create-an-event-ticketing-system-with-google-sheets-google-docs-barcodes-part-1).",
+  "url": "5258-create-a-ticketing-system-with-google-sheets-google-docs-barcodes-android-part-2",
+  "usedApps": [
+    "android",
+    "google-sheets",
+    "builtin"
+  ],
+  "usage": 24
+}

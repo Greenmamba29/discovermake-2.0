@@ -1,0 +1,11 @@
+{
+  "id": 3252,
+  "name": "1. Create a task in Egnyte",
+  "description": "When a new file is added to a specified folder in Egnyte, a new task is created. This scenario assists to [this scenario](https://www.integromat.com/en/integration/3253-2-move-files-meeting-specified-criteria-to-another-folder-and-create-a-task-for-that-files) which moves the file to a specified folder, and to [this scenario,](https://www.integromat.com/en/integration/3254-3-move-files-meeting-specified-criteria-to-another-folder-and-create-file-link-for-that-files) which creates file link to the file and sends it via Slack.",
+  "url": "3252-1-create-a-task-in-egnyte",
+  "usedApps": [
+    "egnyte",
+    "egnyte"
+  ],
+  "usage": 7
+}

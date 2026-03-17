@@ -1,0 +1,12 @@
+{
+  "id": 3593,
+  "name": "Save Shopify orders in Airtable",
+  "description": "Every time there is a new Shopify order, it will be recorded into Airtable. [Here](https://airtable.com/shrf5a7DO8F98BriA) is the table used in this scenario.\nYou can also use [this](https://www.integromat.com/template/3592) template to keep track of your products.",
+  "url": "3593-save-shopify-orders-in-airtable",
+  "usedApps": [
+    "shopify",
+    "builtin",
+    "airtable"
+  ],
+  "usage": 1137
+}

@@ -1,0 +1,13 @@
+{
+  "id": 3070,
+  "name": "Advanced - Create a Job - upload files from Google Drive and convert them in CloudConvert",
+  "description": "Use module Create a Job to convert a large number of files. The scenario [on this link](https://www.integromat.com/en/integration/3062-create-a-new-job-for-export-url-tasks-download-files-from-export-url-tasks-in-cloudconvert) may assist with exporting/downloading the files and uploading them back to Google Drive after the job is finished.",
+  "url": "3070-advanced-create-a-job-upload-files-from-google-drive-and-convert-them-in-cloudconvert",
+  "usedApps": [
+    "google-drive",
+    "util",
+    "builtin",
+    "cloudconvert"
+  ],
+  "usage": 25
+}

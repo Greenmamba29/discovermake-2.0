@@ -1,0 +1,11 @@
+{
+  "id": 2971,
+  "name": "Create a task in Pipedrive CRM after a new click is received in Rebrandly",
+  "description": "When a new specified click is received by Rebrandly, the ID of the person is found by the Rebrandly URL and then used to get the person in Pipedrive. If the person hasn't submitted their form, a new activity is created for the person. This scenario was created to cooperate with [this](https://www.integromat.com/en/integration/2969-create-a-rebrandly-url-with-a-link-of-a-prefilled-typeform-for-a-new-person-in-pipedrive) and [this](https://www.integromat.com/en/integration/2970-update-a-person-in-pipedrive-with-records-from-a-submitted-form-in-typeform) scenario.",
+  "url": "2971-create-a-task-in-pipedrive-crm-after-a-new-click-is-received-in-rebrandly",
+  "usedApps": [
+    "rebrandly",
+    "pipedrive"
+  ],
+  "usage": 3
+}

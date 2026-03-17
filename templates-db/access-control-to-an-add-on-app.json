@@ -1,0 +1,12 @@
+{
+  "id": 11161,
+  "name": "Access control to an add-on app",
+  "description": "Control access to your app or add-on with this scenario, that upon triggering with a webhook returns information whether the user has access to the app/add-on or not. Article that describes the implementation of access control is available\n[here](https://docs.integromat.com/apps/apps-marketplace/tips-and-tricks/control-of-access-in-apps-using-basic-connection).",
+  "url": "11151-access-control-to-an-add-on-app",
+  "usedApps": [
+    "gateway",
+    "google-sheets",
+    "builtin"
+  ],
+  "usage": 84
+}

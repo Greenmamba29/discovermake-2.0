@@ -1,0 +1,12 @@
+{
+  "id": 6589,
+  "name": "Generate a PDF via PDF Generator API from a Google Form response and save it to Google Drive",
+  "description": "This template periodically retrieves new Google Form responses which are used for generating a PDF document via PDF Generator API. The final PDF document is then saved to a Google Drive folder.\n\nThe template expects your PDF Generator API document template to have at least \"Name\" and \"DueDate\" fields.\n\nThe template is using [this sample](https://docs.google.com/forms/d/1dIP2WlpXAIKpsux9tpS4Ext8J61n8iUrTtqqz0Da-uk/edit?usp=sharing) Google Form. Please make a copy and don't make any changes to our sample form. Thank you!\n\nThe template also expects that the form responses are stored in a Google Sheets spreadsheet. More information on how to create this spreadsheet is [here](https://support.integromat.com/hc/en-us/articles/360016195559-Google-Forms) (section 'Creating a Spreadsheet from the Form').\n\nThe template is scheduled to run every 15 minutes. You can change this after you set up the template.",
+  "url": "6589-generate-a-pdf-via-pdf-generator-api-from-a-google-form-response-and-save-it-to-google-drive",
+  "usedApps": [
+    "google-forms",
+    "pdf-generator-api",
+    "google-drive"
+  ],
+  "usage": 219
+}

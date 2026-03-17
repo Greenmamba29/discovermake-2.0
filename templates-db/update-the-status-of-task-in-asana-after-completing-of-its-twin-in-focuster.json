@@ -1,0 +1,12 @@
+{
+  "id": 2909,
+  "name": "Update the status of task in Asana after completing of its twin in Focuster",
+  "description": "When an action in Focuster is completed and matches specified criteria, the status of linked task in Asana is also updated to \"completed\".\nThe template is dependent on [this template](https://www.integromat.com/en/integration/2908-send-a-new-task-from-asana-into-focuster).\nWhen updating the note in Focuster, the string with ID should be always in the end of the note.",
+  "url": "2909-update-the-status-of-task-in-asana-after-completing-of-its-twin-in-focuster",
+  "usedApps": [
+    "focuster",
+    "regexp",
+    "asana"
+  ],
+  "usage": 15
+}
