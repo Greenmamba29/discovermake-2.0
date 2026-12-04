@@ -3,36 +3,8 @@ import { Footer } from "@/components/footer";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Package, ArrowRight } from "lucide-react";
+import { BUNDLES } from "@/lib/bundles";
 
-const BUNDLES = [
-    {
-        id: 1,
-        title: "The Agency Start-Kit",
-        description: "Everything you need to run an automated marketing agency. Includes 10 core workflows.",
-        price: "$199",
-        originalPrice: "$450",
-        image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=1632",
-        features: ["Client Onboarding", "Invoicing System", "Social Media Scheduler", "Lead Enrichment"]
-    },
-    {
-        id: 2,
-        title: "E-Commerce Titan",
-        description: "Scale your Shopify store on autopilot. Customer support, inventory, and marketing automation.",
-        price: "$299",
-        originalPrice: "$600",
-        image: "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&q=80&w=1770",
-        features: ["Cart Recovery", "Order Sync", "Review Requests", "Support Ticket Routing"]
-    },
-    {
-        id: 3,
-        title: "Content Machine",
-        description: "Turn one piece of content into 50. The ultimate repurposing workflow suite.",
-        price: "$149",
-        originalPrice: "$300",
-        image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1770",
-        features: ["YouTube to Blog", "Audio to Social", "Newsletter Gen", "Auto-Posting"]
-    }
-];
 
 export default function BundlesPage() {
     return (
@@ -67,11 +39,11 @@ export default function BundlesPage() {
                                 </div>
                                 <div className="w-full md:w-auto flex flex-col items-center md:items-end gap-4 min-w-[150px]">
                                     <div className="text-right">
-                                        <div className="text-sm text-slate-400 line-through">{bundle.originalPrice}</div>
-                                        <div className="text-3xl font-bold text-blue-600">{bundle.price}</div>
+                                        <div className="text-sm text-slate-400 line-through">${bundle.originalPriceUsd}</div>
+                                        <div className="text-3xl font-bold text-blue-600">${bundle.priceUsd}</div>
                                     </div>
                                     <Button size="lg" className="w-full" asChild>
-                                        <Link href="/checkout?type=bundle">
+                                        <Link href={`/checkout?bundleId=${bundle.id}`}>
                                             Buy Bundle <ArrowRight className="ml-2 w-4 h-4" />
                                         </Link>
                                     </Button>
