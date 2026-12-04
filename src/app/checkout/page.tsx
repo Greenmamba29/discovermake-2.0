@@ -20,8 +20,12 @@ const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
 
 function CheckoutContent() {
     const searchParams = useSearchParams()
-    const itemId = searchParams.get("price") // We passed price, or templateId. Let's handle generic price for MVP
-    const price = Number(itemId) || 50; // Default fallback
+    // The server prices the item from its id; the URL carries no amount.
+    const templateId = searchParams.get("templateId")
+    const bundleId = searchParams.get("bundleId")
+    const [item, setItem] = useState<{ name: string; coverImage?: string; amount: number } | null>(null)
+    const [checkoutError, setCheckoutError] = useState<string | null>(null)
+    const price = item?.amount ?? 0
 
     const { user, loading } = useAuth();
     const router = useRouter();
@@ -41,21 +45,25 @@ function CheckoutContent() {
             fetch("/api/checkout/create-payment-intent", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ items: [{ id: "template-1" }], price: price }),
+                body: JSON.stringify({ templateId, bundleId }),
             })
                 .then((res) => res.json())
                 .then((data) => {
                     if (data.clientSecret) {
                         setClientSecret(data.clientSecret);
+                        setItem(data.item);
+                    } else {
+                        setCheckoutError(data.error || "Could not start checkout.");
                     }
-                });
+                })
+                .catch(() => setCheckoutError("Could not start checkout."));
         }
-    }, [user, price]);
+    }, [user, templateId, bundleId]);
 
     // Template Data Mock (Visuals)
     const template = {
-        name: "Premium Automation Template",
-        coverImage: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1974&auto=format&fit=crop",
+        name: item?.name ?? "Loading…",
+        coverImage: item?.coverImage || "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1974&auto=format&fit=crop",
         price: price
     };
 
@@ -112,6 +120,11 @@ function CheckoutContent() {
                                         <Elements options={options} stripe={stripePromise}>
                                             <CheckoutForm price={price} />
                                         </Elements>
+                                    ) : checkoutError ? (
+                                        <div role="alert" className="text-center py-12 text-red-600">
+                                            <p className="font-medium">{checkoutError}</p>
+                                            <Link href="/templates" className="text-sm underline mt-2 inline-block">Back to templates</Link>
+                                        </div>
                                     ) : (
                                         <div className="text-center py-12 text-slate-500">
                                             <Loader2 className="w-8 h-8 animate-spin mx-auto mb-4" />

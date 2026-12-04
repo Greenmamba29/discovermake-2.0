@@ -65,7 +65,7 @@ export function TemplateActions({ hoursSaved, price, templateId }: TemplateActio
                 setShowToast(true);
             } else {
                 // Send to checkout
-                router.push(`/checkout?templateId=${templateId}&price=${price}`);
+                router.push(`/checkout?templateId=${encodeURIComponent(templateId)}`);
             }
         } catch (error) {
             console.error("Action failed:", error);
