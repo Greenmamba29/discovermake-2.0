@@ -14,9 +14,14 @@ async function syncNotionToLocal() {
         let cursor: string | undefined = undefined;
         let count = 0;
 
+        // Notion API 2025-09+: databases contain data sources; rows are queried per data source.
+        const database: any = await notion.databases.retrieve({ database_id: NOTION_DB_ID! });
+        const dataSourceId: string | undefined = database.data_sources?.[0]?.id;
+        if (!dataSourceId) throw new Error(`Notion database ${NOTION_DB_ID} has no data source`);
+
         while (hasMore) {
-            const response: any = await notion.databases.query({
-                database_id: NOTION_DB_ID!,
+            const response: any = await notion.dataSources.query({
+                data_source_id: dataSourceId,
                 start_cursor: cursor,
             });
 

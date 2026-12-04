@@ -96,7 +96,7 @@ export default function DashboardPage() {
                                 </div>
                                 <div>
                                     <p className="text-sm font-medium text-slate-500">Active Subscription</p>
-                                    <h3 className="text-2xl font-bold text-slate-900 dark:text-white capitalize">{userData?.subscription || "Free"}</h3>
+                                    <h3 className="text-2xl font-bold text-slate-900 dark:text-white capitalize">{userData?.subscription_tier || "Free"}</h3>
                                 </div>
                             </div>
                         </div>

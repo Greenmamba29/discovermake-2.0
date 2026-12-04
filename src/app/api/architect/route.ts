@@ -1,14 +1,14 @@
 import { google } from '@ai-sdk/google';
-import { streamText } from 'ai';
+import { convertToModelMessages, streamText, type UIMessage } from 'ai';
 
 export const maxDuration = 30;
 
 export async function POST(req: Request) {
   try {
-    const { messages } = await req.json();
+    const { messages }: { messages: UIMessage[] } = await req.json();
 
-    const result = await streamText({
-      model: google('gemini-1.5-flash'),
+    const result = streamText({
+      model: google('gemini-2.5-flash'),
       system: `You are an expert Automation Architect for Make.com.
     Your goal is to help users design automation workflows.
     
@@ -33,10 +33,10 @@ export async function POST(req: Request) {
     }
     \`\`\`
     `,
-      messages,
+      messages: await convertToModelMessages(messages),
     });
 
-    return result.toDataStreamResponse();
+    return result.toUIMessageStreamResponse();
   } catch (error) {
     console.error("AI Architect Error:", error);
     return new Response(JSON.stringify({ error: "Failed to generate architecture" }), { status: 500 });

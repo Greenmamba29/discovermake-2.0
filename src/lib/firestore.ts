@@ -24,6 +24,7 @@ export interface UserProfile {
     subscription_tier?: "free" | "pro" | "agency";
     stripeCustomerId?: string;
     saved_templates?: string[];
+    downloads?: number;
 }
 
 export interface Review {

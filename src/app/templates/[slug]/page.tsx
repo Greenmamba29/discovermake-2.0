@@ -8,8 +8,9 @@ import { TemplateActions } from "@/components/TemplateActions";
 import BlueprintVisualization from "@/components/blueprint-visualization";
 import { ReviewSection } from "@/components/review-section";
 
-export default async function TemplateDetailPage({ params }: { params: { slug: string } }) {
-    const template = await getTemplateBySlug(params.slug);
+export default async function TemplateDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+    const { slug } = await params;
+    const template = await getTemplateBySlug(slug);
 
     if (!template) {
         notFound();
@@ -133,7 +134,7 @@ export default async function TemplateDetailPage({ params }: { params: { slug: s
                                 </div>
                             </div>
 
-                            <TemplateActions hoursSaved={template.monthlyHoursSaved || 5} price={template.price} />
+                            <TemplateActions hoursSaved={template.monthlyHoursSaved || 5} price={template.price} templateId={template.id} />
 
                             <div className="mt-6 pt-6 border-t border-slate-100 dark:border-slate-800 space-y-3">
                                 <div className="flex items-center gap-2 text-sm text-slate-500">

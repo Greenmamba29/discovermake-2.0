@@ -3,13 +3,18 @@
 import { Sparkles, Bot, ArrowRight, Lock, Send, StopCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useChat } from "@ai-sdk/react";
-import { useRef, useEffect } from "react";
+import { DefaultChatTransport } from "ai";
+import { useRef, useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
 
 export default function ArchitectPage() {
-    const { messages, input, handleInputChange, handleSubmit, isLoading, stop } = useChat({
-        api: '/api/architect',
+    const [input, setInput] = useState("");
+    const { messages, sendMessage, status, stop } = useChat({
+        transport: new DefaultChatTransport({ api: '/api/architect' }),
     });
+    const isLoading = status === 'submitted' || status === 'streaming';
+    const textOf = (m: (typeof messages)[number]) =>
+        m.parts.map((p) => (p.type === 'text' ? p.text : '')).join('');
 
     const messagesEndRef = useRef<HTMLDivElement>(null);
 
@@ -27,7 +32,7 @@ export default function ArchitectPage() {
                     </div>
                     <div>
                         <h1 className="text-xl font-bold">AI Scenario Architect</h1>
-                        <p className="text-xs text-slate-400">Powered by Gemini 1.5 Flash</p>
+                        <p className="text-xs text-slate-400">Powered by Gemini 2.5 Flash</p>
                     </div>
                 </div>
             </div>
@@ -63,7 +68,7 @@ export default function ArchitectPage() {
                                             code: ({ children }) => <code className="bg-black/30 px-1 py-0.5 rounded text-sm font-mono">{children}</code>,
                                         }}
                                     >
-                                        {m.content}
+                                        {textOf(m)}
                                     </ReactMarkdown>
                                 </div>
                             </div>
@@ -79,7 +84,10 @@ export default function ArchitectPage() {
                     <form
                         onSubmit={(e) => {
                             e.preventDefault();
-                            handleSubmit(e);
+                            const text = input.trim();
+                            if (!text || isLoading) return;
+                            sendMessage({ text });
+                            setInput("");
                         }}
                         className="relative flex items-center gap-2 bg-slate-900 border border-slate-800 rounded-2xl p-2 focus-within:ring-2 focus-within:ring-indigo-500/50 transition-all"
                     >
@@ -88,7 +96,7 @@ export default function ArchitectPage() {
                         </div>
                         <input
                             value={input}
-                            onChange={handleInputChange}
+                            onChange={(e) => setInput(e.target.value)}
                             placeholder="e.g. 'Sync new Shopify orders to QuickBooks and notify me on Slack...'"
                             className="flex-1 bg-transparent border-none focus:outline-none text-white placeholder:text-slate-500 h-10"
                         />

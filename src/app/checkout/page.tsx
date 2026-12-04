@@ -5,12 +5,12 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { MOCK_TEMPLATES } from "@/lib/mock-data"
-import { Shield, Lock, CheckCircle2 } from "lucide-react"
+import { Shield, Lock, CheckCircle2, Loader2 } from "lucide-react"
 import Link from "next/link"
 import { loadStripe } from "@stripe/stripe-js"
 import { Elements } from "@stripe/react-stripe-js"
 import { CheckoutForm } from "@/components/checkout-form"
-import { useEffect, useState } from "react"
+import { Suspense, useEffect, useState } from "react"
 import { useAuth } from "@/components/auth-provider"
 
 // Initialize Stripe outside render to avoid recreation
@@ -18,7 +18,7 @@ const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
     ? loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY)
     : null;
 
-export default function CheckoutPage() {
+function CheckoutContent() {
     const searchParams = useSearchParams()
     const itemId = searchParams.get("price") // We passed price, or templateId. Let's handle generic price for MVP
     const price = Number(itemId) || 50; // Default fallback
@@ -160,5 +160,13 @@ export default function CheckoutPage() {
 
             <Footer />
         </div>
+    )
+}
+
+export default function CheckoutPage() {
+    return (
+        <Suspense fallback={<div className="min-h-screen flex items-center justify-center"><Loader2 className="w-8 h-8 animate-spin text-slate-400" /></div>}>
+            <CheckoutContent />
+        </Suspense>
     )
 }

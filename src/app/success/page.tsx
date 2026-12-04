@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/auth-provider";
 import { useRouter } from "next/navigation";
 
-export default function SuccessPage() {
+function SuccessPageContent() {
     const searchParams = useSearchParams();
     const { user, loading } = useAuth();
     // Payment intent logic would go here to confirm status
@@ -52,5 +52,13 @@ export default function SuccessPage() {
             </main>
             <Footer />
         </div>
+    );
+}
+
+export default function SuccessPage() {
+    return (
+        <Suspense fallback={<div className="min-h-screen" />}>
+            <SuccessPageContent />
+        </Suspense>
     );
 }
